@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1760738170 source:c:\users\smart\documents\new folder\led_blink\main.c
+	<stdio.h>
+	<stdlib.h>
+	<unistd.h>
+
